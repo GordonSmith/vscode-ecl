@@ -9,6 +9,55 @@ Previously generated content (from standard-version) has been retained.
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.44.0](https://github.com/GordonSmith/vscode-ecl/compare/ecl-v2.43.1...ecl-v2.44.0) (2026-12-02)
+
+
+### Features
+
+* add AI tool to fetch ECL Archive ([#488](https://github.com/GordonSmith/vscode-ecl/issues/488)) ([9e54966](https://github.com/GordonSmith/vscode-ecl/commit/9e549669df3a8d094f75ce28d78ea880ed8c92c1))
+* add Get Workunit Metrics tool for performance metrics retrieval ([#489](https://github.com/GordonSmith/vscode-ecl/issues/489)) ([e5a8b65](https://github.com/GordonSmith/vscode-ecl/commit/e5a8b659c67cb7f2deef1d3f081701f704d265db))
+* add KEL activation and deactivation commands with localization support ([14c2423](https://github.com/GordonSmith/vscode-ecl/commit/14c2423f9c1a20c2cd77fb19c6d752e2aa07aded))
+* add KEL activation and related prompts in multiple languages ([f18476b](https://github.com/GordonSmith/vscode-ecl/commit/f18476b7b9678eb1514f29d9cc213ef353719478))
+* add Logical Files tree to HPCC Resources view ([a4f7b11](https://github.com/GordonSmith/vscode-ecl/commit/a4f7b1159fd019e355019c5ffc18123960586a37))
+* add Maven settings handling and error prompts in KEL commands ([75edb3c](https://github.com/GordonSmith/vscode-ecl/commit/75edb3c1f8f826abbef3b498a0936d3fed2f6287))
+* add Maven settings handling and error prompts in KEL commands ([ff1fff1](https://github.com/GordonSmith/vscode-ecl/commit/ff1fff1984e85feb8b2a27efee3900b0034dff2f))
+* add RAG documentaion tool ([#498](https://github.com/GordonSmith/vscode-ecl/issues/498)) ([d984c8e](https://github.com/GordonSmith/vscode-ecl/commit/d984c8eceb2805cbcfc56e3cbc6bf484a64c4648))
+* add release please support ([76a4771](https://github.com/GordonSmith/vscode-ecl/commit/76a4771a21f311c8ae31b49b9de49a3a61055d3f))
+* add WU Error/Warning AI tool ([#487](https://github.com/GordonSmith/vscode-ecl/issues/487)) ([cbacf13](https://github.com/GordonSmith/vscode-ecl/commit/cbacf13954e8695cf4582fa686c6d2064fc3f3cf))
+* add WUQuery AI tool ([#483](https://github.com/GordonSmith/vscode-ecl/issues/483)) ([f822bdb](https://github.com/GordonSmith/vscode-ecl/commit/f822bdb03cccdb4206d9062ebefe5d0e1696a367))
+* enhance ECL Watch integration with new browsing commands and URL handling ([9299830](https://github.com/GordonSmith/vscode-ecl/commit/929983075b0a537ee2e38bcc9344cf9e880cf42b))
+* enhance KEL functionality with improved Maven credential detection and expanded language provider capabilities ([2dc02ea](https://github.com/GordonSmith/vscode-ecl/commit/2dc02ea14b993892c59280f51ac3aa35ea1e884e))
+* improve kel locate heuristics ([1b08ff5](https://github.com/GordonSmith/vscode-ecl/commit/1b08ff59f43b82c71bfc1cf7a864c0cceaa4711b))
+* refresh docs vector db ([5871ece](https://github.com/GordonSmith/vscode-ecl/commit/5871ece30c2cb2d61be35b278faed5d25c5b1b58))
+* reworked credential management ([#473](https://github.com/GordonSmith/vscode-ecl/issues/473)) ([17db48e](https://github.com/GordonSmith/vscode-ecl/commit/17db48e4f0c66d064b0250b26ca5444c924a905e))
+* update session management to store launch configuration and target cluster in workspace state ([#494](https://github.com/GordonSmith/vscode-ecl/issues/494)) ([e502a31](https://github.com/GordonSmith/vscode-ecl/commit/e502a312326bac898e7e80f078315fb815687cbe))
+
+
+### Bug Fixes
+
+* [@ecl](https://github.com/ecl) chat regression ([837a9db](https://github.com/GordonSmith/vscode-ecl/commit/837a9db695ba4dfdb2f3a60bf12429031d60f672))
+* add error logging to pw migration ([5e1ad87](https://github.com/GordonSmith/vscode-ecl/commit/5e1ad872a0b9e9ad81bbcfc45f73d7f566e7a680))
+* bump TypeScript to version 7.0.2 ([cce2c2d](https://github.com/GordonSmith/vscode-ecl/commit/cce2c2d41e1711f66c90d82cca9057d50093aacb))
+* bump versions (security) ([212ca80](https://github.com/GordonSmith/vscode-ecl/commit/212ca8032ccca65699ba3bf9afc800e759897aaf))
+* bump versions (security) ([e23df0f](https://github.com/GordonSmith/vscode-ecl/commit/e23df0fd27adff0c00ed792b8c48cac0395b7c50))
+* bump versions and modernise result views ([8955967](https://github.com/GordonSmith/vscode-ecl/commit/89559676158f6981b23a61a8f6ba043dbb3232ae))
+* rejectUnauthorised failing in some circumstances ([#492](https://github.com/GordonSmith/vscode-ecl/issues/492)) ([34fca8f](https://github.com/GordonSmith/vscode-ecl/commit/34fca8fb6f74d85a8df51ad6c12305f9446d7cb6))
+* release please failed publish tag ([9261098](https://github.com/GordonSmith/vscode-ecl/commit/926109845a7910ce1cf7bc31003e016109aad963))
+* remove [@ecl](https://github.com/ecl) agent (deprecated) ([c992df7](https://github.com/GordonSmith/vscode-ecl/commit/c992df791c7c5c3cc94593c1b82bd5ac302ec19d))
+* restore logical file review improvements ([50ea70e](https://github.com/GordonSmith/vscode-ecl/commit/50ea70e2ac120d34b5b30485ce3b900315ce0fd4))
+* stub.htm version cutoff used wrong version ([e2adae5](https://github.com/GordonSmith/vscode-ecl/commit/e2adae56d353737462cb15345e8cb736433c313e))
+* sync issues and results styles ([3b1a05a](https://github.com/GordonSmith/vscode-ecl/commit/3b1a05a44c94ac8799c543377a9381f1f34dd1e6))
+* update dependencies and improve ECL assistant instructions ([18ddf6e](https://github.com/GordonSmith/vscode-ecl/commit/18ddf6e7962d5d06ef83fbf78969cae9fd8f908d))
+* update dependencies and improve logging ([8013fc9](https://github.com/GordonSmith/vscode-ecl/commit/8013fc98eb1574d0e9571bf6bbbc1960349a72be))
+* update dependencies and improve session management ([#478](https://github.com/GordonSmith/vscode-ecl/issues/478)) ([56822c2](https://github.com/GordonSmith/vscode-ecl/commit/56822c28722c09163adc8b9e9d9452421ec1d2b0))
+* update dependencies to latest versions ([ee39d4f](https://github.com/GordonSmith/vscode-ecl/commit/ee39d4f736d7fec5286dc709b1cd11ba3837f324))
+* update dependencies to latest versions ([f58145a](https://github.com/GordonSmith/vscode-ecl/commit/f58145a3b5aad396ee1cf788dea32f65dc1ade41))
+* update package.json and add css type declarations ([dea465d](https://github.com/GordonSmith/vscode-ecl/commit/dea465dce64fc631ac6211300b518cd265c74dde))
+* update README with highlights for v2.38.x and testing instructions ([7db7d18](https://github.com/GordonSmith/vscode-ecl/commit/7db7d182b5ee41a46ba47393d007635198735167))
+* update tooltip and group names for HPCC platform commands and improve session management ([#481](https://github.com/GordonSmith/vscode-ecl/issues/481)) ([0673025](https://github.com/GordonSmith/vscode-ecl/commit/0673025665bf83acc8b272e312fa8642272ad0d1))
+* update translations from HPCC Platform 10.8.10 ([#545](https://github.com/GordonSmith/vscode-ecl/issues/545)) ([40e0244](https://github.com/GordonSmith/vscode-ecl/commit/40e0244c526dbc1c3339cdf0d4421ed25ffca2f9))
+* update webview-test URLs and improve cell rendering in WUResultStore ([0660f26](https://github.com/GordonSmith/vscode-ecl/commit/0660f268345bebaa83722e3879a0cc27d7a3025a)), closes [#534](https://github.com/GordonSmith/vscode-ecl/issues/534)
+
 ## [2.43.1](https://github.com/hpcc-systems/vscode-ecl/compare/ecl-v2.43.0...ecl-v2.43.1) (2026-11-13)
 
 
